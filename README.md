@@ -1,16 +1,54 @@
-## Hi there 👋
+# 👋 Hi, I'm Gusita Christa!
 
-<!--
-**gusitachrista/gusitachrista** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+You can call me **Sita** — nice to meet you! 👋
 
-Here are some ideas to get you started:
+🎓 **Law Graduate** | 💻 **Information Systems Student** | 🚀 **Tech Enthusiast**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Law graduate with a growing interest in technology and information systems. Currently, I'm exploring **web development** and learning how technology can be used to solve problems and build digital solutions.
+
+With a background in law and a growing passion for technology, I'm interested in exploring the intersection of **law, technology, and digital solutions**.
+
+---
+
+## 🧑‍💻 About Me
+
+* ⚖️ Background in **Law**
+* 💻 Currently studying **Information Systems**
+* 🌱 Learning **Software Engineering** and **Web Development**
+* 🛠️ Exploring **Laravel, PHP, MySQL, Git & GitHub**
+* 💡 Interested in how technology can transform ideas into practical solutions
+* 🚀 Continuously learning, building, and improving
+
+---
+
+## 🛠️ Skills & Tech Stack
+
+* 💻 **Languages:** PHP · JavaScript
+* 🌐 **Web:** HTML · CSS · Laravel
+* 🗄️ **Database:** MySQL
+
+---
+
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gusitachrista)
+
+---
+
+## ⚡ Fun Facts
+
+* ⚖️ Law was my starting point, technology is my new journey.
+* 💡 Enjoy learning things by turning ideas into projects.
+* 🧩 Like discovering connections between different fields.
+* 🚀 Always curious, always learning.
+
+---
+
+## 💬 Quote
+
+> "Stay curious, explore, learn, build, improve, and repeat."
+
+---
+
+⭐ **Thanks for visiting my profile!**
+
